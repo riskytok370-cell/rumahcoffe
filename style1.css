@@ -1,0 +1,136 @@
+body {
+    background-color: #b0b0b2;
+}
+
+.banner {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(239, 239, 239, 0.4)) ,url('https://i.pinimg.com/1200x/e3/60/e0/e360e055513b2294364b5617c160dd5d.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.produk-banner{
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(239, 239, 239, 0.4)) ,url('https://i.pinimg.com/1200x/e3/60/e0/e360e055513b2294364b5617c160dd5d.jpg');
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.bg-utama {
+    background: linear-gradient(rgba(166, 167, 166, 0.4), #999b9966),;
+}
+
+.menu {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,1), rgba(0,0,0,0.4));
+}
+
+.card img {
+    aspect-ratio: 3 / 4;
+}
+
+.serv {
+    background: gray;
+}
+
+.icon-service {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: solid white 2px;
+    color: white;
+}
+
+.pro {
+    background-color: rgb(204, 215, 210);
+}
+
+.testimony {
+    background-color: rgb(196, 195, 196) !important;
+    margin-bottom: 5px;
+}
+
+.testimony-card {
+    background: #00000012 !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 16px;
+    padding: 28px;
+    transition: .5s;
+    height: 100%;
+}
+
+.testimony-card:hover {
+    transform: translateY(-6px);
+    background: rgba(37, 19, 19, 0.13);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.testimony-card .quote-icon {
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.3);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.testimony-card .author {
+    font-size: 0.8rem;
+    color: rgba(242, 238, 238, 0.55);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.testimony-card p {
+    font-size: 0.88rem;
+    color: rgba(249, 245, 245, 0.8);
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.testimony-card .stars {
+    color: #FFC107;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+/* .produk-footer {
+    background-color: #b0b0b0
+    
+}
+    
+.produk-footer .social-icon {
+    font-size: 1.6rem;
+    color:rgb(247, 251, 249);
+    transition: 0.3s;
+}
+
+.produk-footer .social-icon:hover {
+    color: #FFC107
+} */
+.container-Subscribe {
+    background-color: rgba(139, 93, 93, 0.7);
+ }
+
+ .testimony  h5 {
+    color: white;
+     font-weight: bold;
+     margin-bottom: 20px;
+ }
+
+ .produk-footer {
+    background-color: #b0b0b0
+}
+
+.produk-footer .social-icon {
+    font-size: 1.6rem;
+    color:rgb(247, 251, 249);
+    transition: 0.3s;
+}
+
+.produk-footer .social-icon:hover {
+    color: #FFC107
+}
+.container-Subscribe {
+    background-color: rgba(139, 93, 93, 0.7);
+ }

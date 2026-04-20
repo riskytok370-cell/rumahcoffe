@@ -1,0 +1,70 @@
+.banner {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(239, 239, 239, 0.4)) ,url('https://i.pinimg.com/1200x/e3/60/e0/e360e055513b2294364b5617c160dd5d.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.produk-banner{
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(239, 239, 239, 0.4)) ,url('https://i.pinimg.com/1200x/e3/60/e0/e360e055513b2294364b5617c160dd5d.jpg');
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.card img {
+    aspect-ratio: 3 / 4;
+}
+
+.serv {
+    background-color: rgb(227, 133, 17);
+}
+
+.icon-service {
+    width: 90px;
+    height: 90px;
+    border: solid #fff 2px;
+    border-radius: 50%;
+    color: #fff;
+}
+
+
+
+.footer {
+    background-color: #ffffff;
+}
+
+.footer .social-icon {
+    font-size: 1.6rem;
+    color: #fff;
+    transition: .3s;
+}
+
+.footer .social-icon:hover {
+    color: #FFC107
+}
+
+.footer {
+    background-color: #595959;
+}
+
+.hovered-card {
+    transition: 0.3s;
+}
+
+.hovered-card:hover {
+    transform: translateY(-5px);
+}
+
+.reservasi {
+   background-color: white;
+   height: 100vh;
+}
+
+
+#cart .btn-pink {
+    background-color: rgb(115, 186, 219);
+    color: white;
+}
+
